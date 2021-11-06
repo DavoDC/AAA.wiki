@@ -1,7 +1,7 @@
 ## _How to Play the Game_
 ###  1. **Download the repo as a ZIP** 
 - Just in your browser
-- OR clone the repo if you are proficient with this `git clone https://github.com/DavoDC/AAA/`)
+- OR clone the repo if you are proficient with this `git clone https://github.com/DavoDC/AAA/`
 ### 2. **Extract it to a folder**
 ### 3. **Open the "Executable" folder**
 ### 4. **Run AAA.exe**
