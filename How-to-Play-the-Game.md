@@ -1,4 +1,3 @@
-## _How to Play the Game_
 ###  1. **Download the repo as a ZIP** 
 - Just in your browser
 - OR clone the repo if you are proficient with this `git clone https://github.com/DavoDC/AAA/`
